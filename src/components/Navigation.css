@@ -1,0 +1,34 @@
+.navigation {
+  display: flex;
+  justify-content: space-around;
+  padding: 10px;
+  background: var(--tg-theme-bg-color, #fff);
+  border-bottom: 1px solid var(--tg-theme-hint-color, #ccc);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-item {
+  flex: 1;
+  text-align: center;
+  padding: 10px;
+  text-decoration: none;
+  color: var(--tg-theme-text-color, #000);
+  border-radius: 8px;
+  transition: background-color 0.2s;
+  font-size: 14px;
+}
+
+.nav-item.active {
+  background: var(--tg-theme-button-color, #3390ec);
+  color: var(--tg-theme-button-text-color, #fff);
+}
+
+.nav-item:hover {
+  background: var(--tg-theme-secondary-bg-color, #f0f0f0);
+}
+
+.nav-item.active:hover {
+  background: var(--tg-theme-button-color, #3390ec);
+}
